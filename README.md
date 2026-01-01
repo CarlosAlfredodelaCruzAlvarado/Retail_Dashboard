@@ -230,3 +230,7 @@ El proyecto se encuentra finalizado y listo para su revisión como pieza de port
 - Versión de datos simulados y anonimizada para fines de demostración.
 
 Este proyecto fue desarrollado como un ejercicio práctico basado en un caso real de negocio, con enfoque en análisis de datos, Business Intelligence y diseño orientado a usuarios ejecutivos.
+
+<img width="1455" height="836" alt="image" src="https://github.com/user-attachments/assets/e452e6bc-6342-478a-b293-06d00d371b99" />
+
+
